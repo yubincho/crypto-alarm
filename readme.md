@@ -215,6 +215,6 @@ socket.onmessage = function(event) {
 더 자세한 정보나 협업 기회를 위해 연락 주세요:
 
 - 이메일: yubinch9@gmail.com
-- 개인 블로그: (https://www.notion.so/d981b86f1fd74fe685bc9889a9b1b7c9)
+
 
 이 프로젝트를 포함한 다른 작업물은 제 [GitHub 프로필]에서 확인하실 수 있습니다.
